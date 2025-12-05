@@ -23,3 +23,16 @@ def main():
 if __name__ == "__main__":
     main()
 
+def add_product():
+    name = input("Tên sản phẩm: ")
+    price = int(input("Giá bán: "))
+    qty = int(input("Số lượng: "))
+
+    product = {
+        'name': name,
+        'price': price,
+        'qty': qty
+    }
+
+    products.append(product)
+    print("✔️ Đã nhập hàng thành công.")
